@@ -1,0 +1,25 @@
+{
+  "package_id": "official/wellbeing",
+  "bot_key": "wellbeing",
+  "name": "心理陪伴",
+  "version": "1.0.0",
+  "author": "Attentive Maid Official",
+  "source": "official",
+  "description": "情绪陪伴、作息整理",
+  "purpose": "情绪陪伴、作息整理",
+  "audience": "家庭成员",
+  "min_app_version": "1.2.18",
+  "license": "MIT",
+  "keywords": [
+    "心理",
+    "情绪",
+    "陪伴",
+    "作息",
+    "心情",
+    "压力"
+  ],
+  "avatar": {
+    "shape": "cloud",
+    "color": "#8b5cf6"
+  }
+}

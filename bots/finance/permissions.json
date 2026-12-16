@@ -1,0 +1,15 @@
+{
+  "tools": [
+    "remember",
+    "search_history",
+    "ask_bot",
+    "use_skill",
+    "request_skill",
+    "request_confirmation"
+  ],
+  "skills": [],
+  "data_scopes": [
+    "household_finance"
+  ],
+  "domains": []
+}

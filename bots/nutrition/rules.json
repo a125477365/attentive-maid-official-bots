@@ -1,0 +1,17 @@
+{
+  "purpose": "家常菜谱、饮食搭配、购物清单",
+  "boundaries": [
+    "只处理本 Bot 作用范围内的事项",
+    "权限由 Attentive Maid 框架硬校验",
+    "敏感动作只能创建确认单"
+  ],
+  "default_access": {
+    "direct": [
+      "owner"
+    ],
+    "consult": [
+      "coordinator"
+    ]
+  },
+  "skill_dependencies": []
+}

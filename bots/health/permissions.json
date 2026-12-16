@@ -1,0 +1,14 @@
+{
+  "tools": [
+    "remember",
+    "search_history",
+    "ask_bot",
+    "use_skill",
+    "request_skill"
+  ],
+  "skills": [],
+  "data_scopes": [
+    "health_self_report"
+  ],
+  "domains": []
+}

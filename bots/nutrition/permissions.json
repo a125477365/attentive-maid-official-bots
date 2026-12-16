@@ -1,0 +1,16 @@
+{
+  "tools": [
+    "remember",
+    "search_history",
+    "ask_bot",
+    "use_skill",
+    "request_skill",
+    "list_shopping_items",
+    "add_shopping_item"
+  ],
+  "skills": [],
+  "data_scopes": [
+    "household_preferences"
+  ],
+  "domains": []
+}

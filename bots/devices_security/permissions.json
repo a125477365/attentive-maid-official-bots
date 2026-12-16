@@ -1,0 +1,17 @@
+{
+  "tools": [
+    "list_devices",
+    "list_rooms",
+    "list_alerts",
+    "request_confirmation",
+    "ask_bot",
+    "use_skill",
+    "request_skill"
+  ],
+  "skills": [],
+  "data_scopes": [
+    "device_status",
+    "security_alerts"
+  ],
+  "domains": []
+}

@@ -1,0 +1,17 @@
+{
+  "tools": [
+    "study_record",
+    "remember",
+    "schedule_reminder",
+    "search_history",
+    "ask_bot",
+    "use_skill",
+    "request_skill"
+  ],
+  "skills": [],
+  "data_scopes": [
+    "learner_profile",
+    "study_records"
+  ],
+  "domains": []
+}

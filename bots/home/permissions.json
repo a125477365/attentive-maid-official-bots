@@ -1,0 +1,15 @@
+{
+  "tools": [
+    "remember",
+    "schedule_reminder",
+    "search_history",
+    "ask_bot",
+    "use_skill",
+    "request_skill"
+  ],
+  "skills": [],
+  "data_scopes": [
+    "household_tasks"
+  ],
+  "domains": []
+}

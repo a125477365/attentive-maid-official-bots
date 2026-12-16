@@ -1,0 +1,12 @@
+{
+  "tools": [
+    "manage_skill",
+    "draft_skill",
+    "ask_bot"
+  ],
+  "skills": [],
+  "data_scopes": [
+    "skill_registry"
+  ],
+  "domains": []
+}
