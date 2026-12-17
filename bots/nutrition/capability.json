@@ -1,0 +1,43 @@
+{
+  "one_liner": "家常菜谱、饮食搭配、购物清单",
+  "handles": [
+    "菜谱与菜单",
+    "饮食搭配",
+    "营养建议",
+    "购物清单"
+  ],
+  "data_owned": [
+    {
+      "scope": "饮食偏好与购物清单",
+      "subject": "household",
+      "readers": [
+        "household",
+        "owner"
+      ],
+      "coordinator_view": "full"
+    }
+  ],
+  "needs_member": false,
+  "examples": [
+    {
+      "say": "今晚吃什么",
+      "route": "问我"
+    },
+    {
+      "say": "帮我配一周菜单",
+      "route": "问我"
+    }
+  ],
+  "not_handles": [
+    "减重运动计划找运动健身（可拆开问两个）",
+    "谁喜欢吃什么找他的丫鬟"
+  ],
+  "counter_examples": [],
+  "keywords": [],
+  "consent_gate": null,
+  "risk_level": "normal",
+  "priority": 50,
+  "overlaps_with": [
+    "与运动健身分工：我管吃，他管动"
+  ]
+}

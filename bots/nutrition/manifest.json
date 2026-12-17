@@ -2,13 +2,13 @@
   "package_id": "official/nutrition",
   "bot_key": "nutrition",
   "name": "营养厨师",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "Attentive Maid Official",
   "source": "official",
   "description": "家常菜谱、饮食搭配、购物清单",
   "purpose": "家常菜谱、饮食搭配、购物清单",
   "audience": "家庭成员",
-  "min_app_version": "1.2.18",
+  "min_app_version": "1.2.37",
   "license": "MIT",
   "keywords": [
     "营养",
@@ -22,5 +22,14 @@
   "avatar": {
     "shape": "flower",
     "color": "#22c55e"
+  },
+  "capability": {
+    "one_liner": "家常菜谱、饮食搭配、购物清单",
+    "handles": [
+      "菜谱与菜单",
+      "饮食搭配",
+      "营养建议",
+      "购物清单"
+    ]
   }
 }

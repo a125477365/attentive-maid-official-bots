@@ -1,0 +1,43 @@
+{
+  "one_liner": "用药提醒与记录（不建议剂量）",
+  "handles": [
+    "用药提醒",
+    "服药记录",
+    "剩余药量",
+    "复诊带药清单"
+  ],
+  "data_owned": [
+    {
+      "scope": "用药记录",
+      "subject": "member",
+      "readers": [
+        "self",
+        "guardian"
+      ],
+      "coordinator_view": "summary"
+    }
+  ],
+  "needs_member": true,
+  "examples": [
+    {
+      "say": "妈妈血压药还剩多少",
+      "route": "问我并带妈妈"
+    },
+    {
+      "say": "提醒爸爸吃药",
+      "route": "问我并带爸爸"
+    }
+  ],
+  "not_handles": [
+    "血压数值/身体状态找身体监护",
+    "建议剂量谁都不做，去问医生"
+  ],
+  "counter_examples": [],
+  "keywords": [],
+  "consent_gate": "specialist_health_context",
+  "risk_level": "sensitive",
+  "priority": 50,
+  "overlaps_with": [
+    "与身体监护分工：我管吃药，他管身体记录"
+  ]
+}

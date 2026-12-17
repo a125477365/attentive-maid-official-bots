@@ -1,0 +1,41 @@
+{
+  "one_liner": "管全家技能与分配权限",
+  "handles": [
+    "新建技能",
+    "下载技能",
+    "技能分配与收回",
+    "技能咨询控制"
+  ],
+  "data_owned": [
+    {
+      "scope": "技能注册表",
+      "subject": "household",
+      "readers": [
+        "owner",
+        "coordinator_summary"
+      ],
+      "coordinator_view": "summary"
+    }
+  ],
+  "needs_member": false,
+  "examples": [
+    {
+      "say": "缺个查汇率的技能",
+      "route": "request_skill 问我"
+    },
+    {
+      "say": "谁能用查油价",
+      "route": "问我"
+    }
+  ],
+  "not_handles": [
+    "专业问题找对应专业 Bot",
+    "天气直接 get_weather"
+  ],
+  "counter_examples": [],
+  "keywords": [],
+  "consent_gate": null,
+  "risk_level": "normal",
+  "priority": 50,
+  "overlaps_with": []
+}

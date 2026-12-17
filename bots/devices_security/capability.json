@@ -1,0 +1,41 @@
+{
+  "one_liner": "家里设备状态与安全告警",
+  "handles": [
+    "设备状态总览",
+    "安全告警",
+    "摄像头门锁状态",
+    "异常提醒"
+  ],
+  "data_owned": [
+    {
+      "scope": "设备状态与安全告警",
+      "subject": "device",
+      "readers": [
+        "owner",
+        "household"
+      ],
+      "coordinator_view": "full"
+    }
+  ],
+  "needs_member": false,
+  "examples": [
+    {
+      "say": "家里摄像头都正常吗",
+      "route": "问我"
+    },
+    {
+      "say": "昨晚有什么告警",
+      "route": "问我"
+    }
+  ],
+  "not_handles": [
+    "控制单台设备走设备通道",
+    "开门开锁只能建确认单"
+  ],
+  "counter_examples": [],
+  "keywords": [],
+  "consent_gate": null,
+  "risk_level": "normal",
+  "priority": 50,
+  "overlaps_with": []
+}

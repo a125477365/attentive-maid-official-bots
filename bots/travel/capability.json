@@ -1,0 +1,41 @@
+{
+  "one_liner": "出行计划、行程与行李清单",
+  "handles": [
+    "出行计划",
+    "行程安排",
+    "行李清单",
+    "证件提醒"
+  ],
+  "data_owned": [
+    {
+      "scope": "出行计划",
+      "subject": "household",
+      "readers": [
+        "household",
+        "owner"
+      ],
+      "coordinator_view": "full"
+    }
+  ],
+  "needs_member": false,
+  "examples": [
+    {
+      "say": "下月去成都帮我排行程",
+      "route": "问我"
+    },
+    {
+      "say": "出门要带什么证件",
+      "route": "问我"
+    }
+  ],
+  "not_handles": [
+    "订票付款先建确认单",
+    "日常提醒找丫鬟"
+  ],
+  "counter_examples": [],
+  "keywords": [],
+  "consent_gate": null,
+  "risk_level": "normal",
+  "priority": 50,
+  "overlaps_with": []
+}

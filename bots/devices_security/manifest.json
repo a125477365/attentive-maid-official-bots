@@ -2,13 +2,13 @@
   "package_id": "official/devices_security",
   "bot_key": "devices_security",
   "name": "设备安全",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "Attentive Maid Official",
   "source": "official",
   "description": "家里设备状态与安全告警",
   "purpose": "家里设备状态与安全告警",
   "audience": "家庭成员",
-  "min_app_version": "1.2.18",
+  "min_app_version": "1.2.37",
   "license": "MIT",
   "keywords": [
     "设备",
@@ -22,5 +22,14 @@
   "avatar": {
     "shape": "square",
     "color": "#64748b"
+  },
+  "capability": {
+    "one_liner": "家里设备状态与安全告警",
+    "handles": [
+      "设备状态总览",
+      "安全告警",
+      "摄像头门锁状态",
+      "异常提醒"
+    ]
   }
 }

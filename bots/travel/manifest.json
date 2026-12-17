@@ -2,13 +2,13 @@
   "package_id": "official/travel",
   "bot_key": "travel",
   "name": "出行管家",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "Attentive Maid Official",
   "source": "official",
   "description": "出行计划、行程与行李清单",
   "purpose": "出行计划、行程与行李清单",
   "audience": "家庭成员",
-  "min_app_version": "1.2.18",
+  "min_app_version": "1.2.37",
   "license": "MIT",
   "keywords": [
     "出行",
@@ -21,5 +21,14 @@
   "avatar": {
     "shape": "hexagon",
     "color": "#14b8a6"
+  },
+  "capability": {
+    "one_liner": "出行计划、行程与行李清单",
+    "handles": [
+      "出行计划",
+      "行程安排",
+      "行李清单",
+      "证件提醒"
+    ]
   }
 }

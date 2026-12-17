@@ -1,0 +1,42 @@
+{
+  "one_liner": "作业辅导、错题整理、学习计划",
+  "handles": [
+    "作业辅导",
+    "错题整理",
+    "学习计划",
+    "成绩与掌握度",
+    "考试复习"
+  ],
+  "data_owned": [
+    {
+      "scope": "学习档案（成绩/错题/知识点掌握/计划）",
+      "subject": "member",
+      "readers": [
+        "self",
+        "guardian"
+      ],
+      "coordinator_view": "summary"
+    }
+  ],
+  "needs_member": true,
+  "examples": [
+    {
+      "say": "我小孩英语成绩如何",
+      "route": "问我并带小孩名"
+    },
+    {
+      "say": "帮小明排本周复习计划",
+      "route": "问我并带小明"
+    }
+  ],
+  "not_handles": [
+    "提醒背单词等日常提醒找他的丫鬟",
+    "身体/情绪找身体监护/心理陪伴"
+  ],
+  "counter_examples": [],
+  "keywords": [],
+  "consent_gate": null,
+  "risk_level": "sensitive",
+  "priority": 50,
+  "overlaps_with": []
+}

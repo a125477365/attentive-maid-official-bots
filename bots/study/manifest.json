@@ -2,13 +2,13 @@
   "package_id": "official/study",
   "bot_key": "study",
   "name": "学习私教",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "Attentive Maid Official",
   "source": "official",
   "description": "作业辅导、错题整理、学习计划",
   "purpose": "作业辅导、错题整理、学习计划",
   "audience": "家庭成员",
-  "min_app_version": "1.2.18",
+  "min_app_version": "1.2.37",
   "license": "MIT",
   "keywords": [
     "学习",
@@ -23,5 +23,15 @@
   "avatar": {
     "shape": "triangle",
     "color": "#3b82f6"
+  },
+  "capability": {
+    "one_liner": "作业辅导、错题整理、学习计划",
+    "handles": [
+      "作业辅导",
+      "错题整理",
+      "学习计划",
+      "成绩与掌握度",
+      "考试复习"
+    ]
   }
 }

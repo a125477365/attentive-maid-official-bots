@@ -1,0 +1,41 @@
+{
+  "one_liner": "情绪陪伴、作息整理",
+  "handles": [
+    "情绪陪伴",
+    "压力疏导",
+    "作息整理",
+    "心情记录"
+  ],
+  "data_owned": [
+    {
+      "scope": "情绪与作息记录",
+      "subject": "member",
+      "readers": [
+        "self",
+        "guardian"
+      ],
+      "coordinator_view": "summary"
+    }
+  ],
+  "needs_member": true,
+  "examples": [
+    {
+      "say": "小明最近情绪低落",
+      "route": "问我并带小明"
+    },
+    {
+      "say": "我压力大睡不着",
+      "route": "问我"
+    }
+  ],
+  "not_handles": [
+    "身体指标找身体监护",
+    "学习问题找学习私教"
+  ],
+  "counter_examples": [],
+  "keywords": [],
+  "consent_gate": "specialist_health_context",
+  "risk_level": "sensitive",
+  "priority": 50,
+  "overlaps_with": []
+}

@@ -1,0 +1,42 @@
+{
+  "one_liner": "运动计划、散步伸展、活动提醒",
+  "handles": [
+    "运动计划",
+    "散步伸展",
+    "活动量记录",
+    "健身提醒"
+  ],
+  "data_owned": [
+    {
+      "scope": "运动计划与活动记录",
+      "subject": "member",
+      "readers": [
+        "self",
+        "guardian"
+      ],
+      "coordinator_view": "summary"
+    }
+  ],
+  "needs_member": true,
+  "examples": [
+    {
+      "say": "帮我排减重运动计划",
+      "route": "问我"
+    },
+    {
+      "say": "小明这周运动够吗",
+      "route": "问我并带小明"
+    }
+  ],
+  "not_handles": [
+    "饮食菜单找营养厨师（可拆开问两个）"
+  ],
+  "counter_examples": [],
+  "keywords": [],
+  "consent_gate": null,
+  "risk_level": "normal",
+  "priority": 50,
+  "overlaps_with": [
+    "与营养厨师分工：我管动，他管吃"
+  ]
+}

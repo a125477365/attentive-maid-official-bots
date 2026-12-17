@@ -19,6 +19,11 @@ for package in catalog.get("packages", []):
     manifest = json.loads((base / "manifest.json").read_text(encoding="utf-8"))
     if manifest.get("package_id") != package_id or manifest.get("version") != package.get("version"):
         raise SystemExit(f"manifest mismatch: {package_id}")
+    if "capability.json" not in package.get("files", {}):
+        raise SystemExit(f"capability card missing: {package_id}")
+    card = json.loads((base / "capability.json").read_text(encoding="utf-8"))
+    if not card.get("one_liner") or len(card.get("handles") or []) < 3 or not card.get("data_owned") or len(card.get("examples") or []) < 2 or not isinstance(card.get("needs_member"), bool):
+        raise SystemExit(f"capability card incomplete: {package_id}")
     for name, expected in package.get("files", {}).items():
         if Path(name).suffix in {".py", ".js", ".ts", ".sh", ".exe", ".dll", ".so"}:
             raise SystemExit(f"executable file forbidden: {package_id}/{name}")
