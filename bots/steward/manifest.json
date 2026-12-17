@@ -1,0 +1,36 @@
+{
+  "package_id": "official/steward",
+  "bot_key": "steward",
+  "name": "丫鬟",
+  "version": "1.0.0",
+  "bot_type": "steward",
+  "author": "Attentive Maid Official",
+  "source": "official",
+  "description": "每位家人自己的丫鬟模板",
+  "purpose": "每位家人自己的丫鬟模板",
+  "audience": "家庭成员",
+  "min_app_version": "1.2.47",
+  "license": "MIT",
+  "keywords": [
+    "丫鬟",
+    "家人丫鬟",
+    "私人助理"
+  ],
+  "avatar": {
+    "shape": "blob",
+    "color": "#ec4899"
+  },
+  "capability": {
+    "one_liner": "每位家人自己的丫鬟模板",
+    "handles": [
+      "本人日常对话",
+      "本人提醒与例行",
+      "本人渠道接入",
+      "呼叫转达",
+      "勿扰登记"
+    ],
+    "data_tier": "ordinary",
+    "needs_member": true,
+    "consent_gate": null
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "purpose": "每位家人自己的丫鬟模板",
+  "bot_type": "steward",
+  "boundaries": [
+    "只处理能力卡 handles 范围内的事项",
+    "全家的事找总管家",
+    "专业问题找对应专业 Bot",
+    "权限由 Attentive Maid 框架硬校验，Bot 包无可执行代码",
+    "敏感动作只能创建确认单",
+    "模板更新只换灵魂/规则/prompt，记忆权限数据声音保留"
+  ],
+  "default_access": {
+    "direct": [
+      "self"
+    ],
+    "consult": [
+      "coordinator"
+    ]
+  },
+  "skill_dependencies": [],
+  "creation": {
+    "approval": "随家人新建使用模板，更新须户主在参数里确认"
+  },
+  "data_policy": {
+    "tier": "ordinary",
+    "scope": "本人日常记录与提醒",
+    "readers": [
+      "self",
+      "guardian"
+    ],
+    "coordinator_view": "summary"
+  }
+}

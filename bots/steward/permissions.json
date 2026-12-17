@@ -1,0 +1,16 @@
+{
+  "tools": [
+    "ask_bot",
+    "remember",
+    "schedule_reminder",
+    "search_history",
+    "use_skill",
+    "request_skill",
+    "get_weather"
+  ],
+  "skills": [],
+  "data_scopes": [
+    "steward_template"
+  ],
+  "domains": []
+}

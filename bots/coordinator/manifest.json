@@ -1,0 +1,36 @@
+{
+  "package_id": "official/coordinator",
+  "bot_key": "coordinator",
+  "name": "总管家",
+  "version": "1.0.0",
+  "bot_type": "coordinator",
+  "author": "Attentive Maid Official",
+  "source": "official",
+  "description": "户主的丫鬟，兼管全家",
+  "purpose": "户主的丫鬟，兼管全家",
+  "audience": "家庭成员",
+  "min_app_version": "1.2.47",
+  "license": "MIT",
+  "keywords": [
+    "总管家",
+    "管家",
+    "户主丫鬟"
+  ],
+  "avatar": {
+    "shape": "hexagon",
+    "color": "#7c3aed"
+  },
+  "capability": {
+    "one_liner": "户主的丫鬟，兼管全家",
+    "handles": [
+      "户主个人事务",
+      "全家共用事务",
+      "跨家人协调",
+      "审批梳理",
+      "专业 Bot 路由"
+    ],
+    "data_tier": "ordinary",
+    "needs_member": false,
+    "consent_gate": null
+  }
+}

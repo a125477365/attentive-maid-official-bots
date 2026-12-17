@@ -17,3 +17,5 @@
 - `official/skill_manager` 技能管理 1.0.0：管全家技能 · 分配权限
 
 技能管理 Bot 也在本仓库发布；为保证新住户离线初始化和恢复，Attentive Maid 仍保留其系统必需的内置兜底实例。
+
+另有丫鬟/总管家官方模板包 `official/steward`、`official/coordinator`：只更新灵魂/规则/prompt，记忆权限数据声音保留；总管家注册建户自动下载最新版。

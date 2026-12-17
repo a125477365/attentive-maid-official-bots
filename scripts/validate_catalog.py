@@ -19,6 +19,10 @@ for package in catalog.get("packages", []):
     manifest = json.loads((base / "manifest.json").read_text(encoding="utf-8"))
     if manifest.get("package_id") != package_id or manifest.get("version") != package.get("version"):
         raise SystemExit(f"manifest mismatch: {package_id}")
+    if package.get("bot_type", "professional") not in {"professional", "steward", "coordinator"}:
+        raise SystemExit(f"bad bot_type: {package_id}")
+    if package.get("bot_type", "professional") in {"steward", "coordinator"} and (source != "official" or package.get("bot_key") != package.get("bot_type")):
+        raise SystemExit(f"template package must be official: {package_id}")
     if "capability.json" not in package.get("files", {}):
         raise SystemExit(f"capability card missing: {package_id}")
     card = json.loads((base / "capability.json").read_text(encoding="utf-8"))

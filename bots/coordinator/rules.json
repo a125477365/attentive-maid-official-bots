@@ -1,0 +1,32 @@
+{
+  "purpose": "户主的丫鬟，兼管全家",
+  "bot_type": "coordinator",
+  "boundaries": [
+    "只处理能力卡 handles 范围内的事项",
+    "家人日常私事找他的丫鬟",
+    "专业问题找对应专业 Bot",
+    "权限由 Attentive Maid 框架硬校验，Bot 包无可执行代码",
+    "敏感动作只能创建确认单",
+    "模板更新只换灵魂/规则/prompt，记忆权限数据声音保留"
+  ],
+  "default_access": {
+    "direct": [
+      "owner"
+    ],
+    "consult": [
+      "coordinator"
+    ]
+  },
+  "skill_dependencies": [],
+  "creation": {
+    "approval": "总管家注册建户自动下载最新版；丫鬟随家人新建使用模板，更新须户主在参数里确认"
+  },
+  "data_policy": {
+    "tier": "ordinary",
+    "scope": "全家共用事务与审批",
+    "readers": [
+      "owner"
+    ],
+    "coordinator_view": "full"
+  }
+}

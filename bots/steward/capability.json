@@ -1,0 +1,47 @@
+{
+  "one_liner": "每位家人自己的丫鬟模板",
+  "handles": [
+    "本人日常对话",
+    "本人提醒与例行",
+    "本人渠道接入",
+    "呼叫转达",
+    "勿扰登记"
+  ],
+  "data_owned": [
+    {
+      "scope": "本人日常记录与提醒",
+      "subject": "member",
+      "tier": "ordinary",
+      "readers": [
+        "self",
+        "guardian"
+      ],
+      "coordinator_view": "summary"
+    }
+  ],
+  "needs_member": true,
+  "examples": [
+    {
+      "say": "提醒我明天带伞",
+      "route": "给本人设提醒"
+    },
+    {
+      "say": "我休息了别打扰",
+      "route": "登记勿扰"
+    }
+  ],
+  "not_handles": [
+    "全家的事找总管家",
+    "专业问题找对应专业 Bot"
+  ],
+  "counter_examples": [],
+  "keywords": [
+    "丫鬟",
+    "家人丫鬟",
+    "私人助理"
+  ],
+  "consent_gate": null,
+  "risk_level": "sensitive",
+  "priority": 60,
+  "overlaps_with": []
+}

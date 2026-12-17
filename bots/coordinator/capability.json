@@ -1,0 +1,46 @@
+{
+  "one_liner": "户主的丫鬟，兼管全家",
+  "handles": [
+    "户主个人事务",
+    "全家共用事务",
+    "跨家人协调",
+    "审批梳理",
+    "专业 Bot 路由"
+  ],
+  "data_owned": [
+    {
+      "scope": "全家共用事务与审批",
+      "subject": "household",
+      "tier": "ordinary",
+      "readers": [
+        "owner"
+      ],
+      "coordinator_view": "full"
+    }
+  ],
+  "needs_member": false,
+  "examples": [
+    {
+      "say": "我小孩英语成绩如何",
+      "route": "直接问学习私教并带小孩名"
+    },
+    {
+      "say": "帮小明接 QQ",
+      "route": "在总管家直接代办"
+    }
+  ],
+  "not_handles": [
+    "家人日常私事找他的丫鬟",
+    "专业问题找对应专业 Bot"
+  ],
+  "counter_examples": [],
+  "keywords": [
+    "总管家",
+    "管家",
+    "户主丫鬟"
+  ],
+  "consent_gate": null,
+  "risk_level": "sensitive",
+  "priority": 60,
+  "overlaps_with": []
+}

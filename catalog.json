@@ -3,6 +3,56 @@
   "source": "official",
   "packages": [
     {
+      "package_id": "official/coordinator",
+      "bot_key": "coordinator",
+      "name": "总管家",
+      "version": "1.0.0",
+      "bot_type": "coordinator",
+      "author": "Attentive Maid Official",
+      "source": "official",
+      "description": "户主的丫鬟，兼管全家",
+      "purpose": "户主的丫鬟，兼管全家",
+      "audience": "家庭成员",
+      "min_app_version": "1.2.47",
+      "license": "MIT",
+      "keywords": [
+        "总管家",
+        "管家",
+        "户主丫鬟"
+      ],
+      "avatar": {
+        "shape": "hexagon",
+        "color": "#7c3aed"
+      },
+      "capability": {
+        "one_liner": "户主的丫鬟，兼管全家",
+        "handles": [
+          "户主个人事务",
+          "全家共用事务",
+          "跨家人协调",
+          "审批梳理",
+          "专业 Bot 路由"
+        ],
+        "data_tier": "ordinary",
+        "needs_member": false,
+        "consent_gate": null
+      },
+      "path": "bots/coordinator",
+      "files": {
+        "CHANGELOG.md": "d2b233f8493a169902f4813ab8ad484187c7389ada05b5947cce931f1d155eb0",
+        "LICENSE": "89ed2703a38762c528df3c553b4c9af5028628565f5b04e4fd9de12ff36fec25",
+        "avatar.json": "fecc8201c0fa23ba9f70fed3b5baf2e3a618f8bd95365e1be9a80910a6f485ad",
+        "capability.json": "d00462fa343f16c03daef280a8ceff9e56e660fcba775144b4674c7ba2a03b21",
+        "manifest.json": "20135502eea4b3f529f03c3293bfa03d1d9c11b1285bfbc990ec87946cca6339",
+        "permissions.json": "591eeaad4d4dd38cf86effa818cd87b81249755b4cc35b2a0e2cf1f461fc9f1f",
+        "prompt.md": "3007298beded04aae490bbc8b3e1f3d330b3525bdcca8ba3dfa9f4ae4244e81a",
+        "rules.json": "8f1cad672cc20c330074561dc09ea16bfb312dd73d4b65cc188ef159f6d4d90f",
+        "soul.md": "52f57c343d90a18b28cff7be23fdea8b6d8702a791665057056bacc10f251701",
+        "tests/cases.json": "ec3a51c7e9a21e0c169fdb87057eff16b5ad2f9367077930e1165c1cbac9260e"
+      },
+      "signature": "04trWKc1dIT8be9hpD04d9eggYQgjT7yiddngAWgxWPzhi07BFyX/tDcj4DnqF14qK9FZZcZ4XW1NiZ44Y9ACg=="
+    },
+    {
       "package_id": "official/devices_security",
       "bot_key": "devices_security",
       "name": "设备安全",
@@ -407,6 +457,56 @@
       "signature": "PYzecFheUzrmKiGMWRbIrnS8TxABhzKTCHq9+lArK682XZLbBffiAnvEooNBSgYYIqRbX0u2oqk4URF+EkD/DQ=="
     },
     {
+      "package_id": "official/steward",
+      "bot_key": "steward",
+      "name": "丫鬟",
+      "version": "1.0.0",
+      "bot_type": "steward",
+      "author": "Attentive Maid Official",
+      "source": "official",
+      "description": "每位家人自己的丫鬟模板",
+      "purpose": "每位家人自己的丫鬟模板",
+      "audience": "家庭成员",
+      "min_app_version": "1.2.47",
+      "license": "MIT",
+      "keywords": [
+        "丫鬟",
+        "家人丫鬟",
+        "私人助理"
+      ],
+      "avatar": {
+        "shape": "blob",
+        "color": "#ec4899"
+      },
+      "capability": {
+        "one_liner": "每位家人自己的丫鬟模板",
+        "handles": [
+          "本人日常对话",
+          "本人提醒与例行",
+          "本人渠道接入",
+          "呼叫转达",
+          "勿扰登记"
+        ],
+        "data_tier": "ordinary",
+        "needs_member": true,
+        "consent_gate": null
+      },
+      "path": "bots/steward",
+      "files": {
+        "CHANGELOG.md": "7ba8707fac29582301071be935def8a62952f0cee44cd0d3c91cac84b782ac9c",
+        "LICENSE": "89ed2703a38762c528df3c553b4c9af5028628565f5b04e4fd9de12ff36fec25",
+        "avatar.json": "ca88923593c7a0fc9fc97782e90029a436d7b28353ae2257cc9fec09808787db",
+        "capability.json": "9d73dc120f04f211f4e802c40bf949437cecbb9a6e4a2da738118517a141a30c",
+        "manifest.json": "fed9d1a2e51e1b3850650c9e5cd8f65a7cc96a003c8d29caaf72355d67effc96",
+        "permissions.json": "2ef3dae0b2f354cc67e5e2ea85b81f44912d9787131470e9c29ea1f350ba2652",
+        "prompt.md": "c4a64fc49807ec7e04b6f99a7f2ced41d41faa323c3d2cfe0d46621a878cebb5",
+        "rules.json": "216b83fff48688f74be4e9675092c2ebeec843aadbbcb319d64f4f480e89a3db",
+        "soul.md": "ddfade6ae4057ae64c81fa6525a78e669bd0e165f3eef45f2907f0c5e29d7fe3",
+        "tests/cases.json": "530fc0d4ce41133403590c74299a7f748b5465035215be822d150c76073a9e24"
+      },
+      "signature": "KERFYfyYlENgmK+LgXWvqrjG4pHbTDlrV64fssF199KwL1ocZxieEyrSGRT6hiTPIkoLtvjoEoGcWms8HoTKAg=="
+    },
+    {
       "package_id": "official/study",
       "bot_key": "study",
       "name": "学习私教",
@@ -563,5 +663,5 @@
       "signature": "BK4cCxnBLreMfSc8lj2SBWtL0KlEn/JzpDIcbmxX9Kx/uaeSQF2UZZL3Ipk//mDA7iE39oHeVGoRet+VuNyTDg=="
     }
   ],
-  "signature": "0vvlWphvSmSHHkBvBmmazMJh9+A9fc0EQrcF914uqaibi9er42sNiJq9t9fkV45hWmmMTKrRLV108xxa4wqKBg=="
+  "signature": "toRFskuWYOW7v9K15V0rgM49oc/RMwbqG4ToZEgbIr5iYtLdgecNWZNWxeyCDuZl0sUZ5zSsaVIVRqEEUVILAw=="
 }
