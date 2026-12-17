@@ -10,6 +10,7 @@
     {
       "scope": "情绪与作息记录",
       "subject": "member",
+      "tier": "ordinary",
       "readers": [
         "self",
         "guardian"

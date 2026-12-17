@@ -10,6 +10,7 @@
     {
       "scope": "出行计划",
       "subject": "household",
+      "tier": "ordinary",
       "readers": [
         "household",
         "owner"

@@ -10,6 +10,7 @@
     {
       "scope": "运动计划与活动记录",
       "subject": "member",
+      "tier": "ordinary",
       "readers": [
         "self",
         "guardian"

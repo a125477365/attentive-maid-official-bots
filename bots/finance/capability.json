@@ -10,6 +10,7 @@
     {
       "scope": "家庭财务记录",
       "subject": "household",
+      "tier": "financial",
       "readers": [
         "owner"
       ],

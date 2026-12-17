@@ -11,6 +11,7 @@
     {
       "scope": "学习档案（成绩/错题/知识点掌握/计划）",
       "subject": "member",
+      "tier": "ordinary",
       "readers": [
         "self",
         "guardian"

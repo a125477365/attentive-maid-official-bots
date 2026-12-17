@@ -10,6 +10,7 @@
     {
       "scope": "饮食偏好与购物清单",
       "subject": "household",
+      "tier": "ordinary",
       "readers": [
         "household",
         "owner"

@@ -2,13 +2,13 @@
   "package_id": "official/health",
   "bot_key": "health",
   "name": "身体监护",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "author": "Attentive Maid Official",
   "source": "official",
   "description": "身体记录、血压心率、健康自述整理",
   "purpose": "身体记录、血压心率、健康自述整理",
   "audience": "家庭成员",
-  "min_app_version": "1.2.37",
+  "min_app_version": "1.2.39",
   "license": "MIT",
   "keywords": [
     "身体",
@@ -29,6 +29,9 @@
       "身体自述整理",
       "睡眠与身体状态",
       "体检记录整理"
-    ]
+    ],
+    "data_tier": "ordinary",
+    "needs_member": true,
+    "consent_gate": "specialist_health_context"
   }
 }

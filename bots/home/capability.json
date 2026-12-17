@@ -10,6 +10,7 @@
     {
       "scope": "家务安排",
       "subject": "household",
+      "tier": "ordinary",
       "readers": [
         "household",
         "owner"

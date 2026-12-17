@@ -10,6 +10,7 @@
     {
       "scope": "用药记录",
       "subject": "member",
+      "tier": "ordinary",
       "readers": [
         "self",
         "guardian"

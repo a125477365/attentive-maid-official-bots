@@ -2,13 +2,13 @@
   "package_id": "official/home",
   "bot_key": "home",
   "name": "家务管家",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "author": "Attentive Maid Official",
   "source": "official",
   "description": "家务排班、清洁与维修提醒",
   "purpose": "家务排班、清洁与维修提醒",
   "audience": "家庭成员",
-  "min_app_version": "1.2.37",
+  "min_app_version": "1.2.39",
   "license": "MIT",
   "keywords": [
     "家务",
@@ -29,6 +29,9 @@
       "清洁安排",
       "维修提醒",
       "收纳整理"
-    ]
+    ],
+    "data_tier": "ordinary",
+    "needs_member": false,
+    "consent_gate": null
   }
 }

@@ -1,9 +1,12 @@
 {
   "purpose": "家里设备状态与安全告警",
   "boundaries": [
-    "只处理本 Bot 作用范围内的事项",
-    "权限由 Attentive Maid 框架硬校验",
-    "敏感动作只能创建确认单"
+    "只处理能力卡 handles 范围内的事项",
+    "控制单台设备走设备通道",
+    "开门开锁只能建确认单",
+    "权限由 Attentive Maid 框架硬校验，Bot 包无可执行代码、不能自己加密或保管密钥",
+    "敏感动作只能创建确认单",
+    "不读他人私人记忆/私人对话，跨域只能咨询 owner Bot 拿收窄视图"
   ],
   "default_access": {
     "direct": [
@@ -13,5 +16,32 @@
       "coordinator"
     ]
   },
-  "skill_dependencies": []
+  "skill_dependencies": [],
+  "creation": {
+    "approval": "户主点下载安装即审批；对话安装须户主明确同意后才安装",
+    "default_access": {
+      "direct": [
+        "owner"
+      ],
+      "consult": [
+        "coordinator"
+      ]
+    },
+    "after_install": "自动咨询总管家定使用权限方案，户主确认后按方案改，拒绝保持默认"
+  },
+  "data_policy": {
+    "tier": "ordinary",
+    "scope": "设备状态与安全告警",
+    "subject": "device",
+    "readers": [
+      "owner",
+      "household"
+    ],
+    "coordinator_view": "full",
+    "consent_gate": null,
+    "minor_guest": "未成年本人+登记监护人按 readers，成年家人户主不自动可看，客人默认不建长期档案",
+    "export": "本人可导出，未成年监护人可导出未成年数据，验身份留审计，不经其他 Bot 转手",
+    "delete": "删除 Bot 默认删业务数据/记忆/权限；禁用保留数据但不可读写；删家人勾删记忆同步清该家人档案",
+    "sharing": "敏感明细不进家庭共用记忆和其他 Bot 长期记忆，转问只带最小必要汇总"
+  }
 }

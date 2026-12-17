@@ -10,6 +10,7 @@
     {
       "scope": "技能注册表",
       "subject": "household",
+      "tier": "ordinary",
       "readers": [
         "owner",
         "coordinator_summary"

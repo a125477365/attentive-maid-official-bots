@@ -10,6 +10,7 @@
     {
       "scope": "身体健康记录",
       "subject": "member",
+      "tier": "ordinary",
       "readers": [
         "self",
         "guardian"

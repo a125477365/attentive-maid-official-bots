@@ -10,6 +10,7 @@
     {
       "scope": "设备状态与安全告警",
       "subject": "device",
+      "tier": "ordinary",
       "readers": [
         "owner",
         "household"
