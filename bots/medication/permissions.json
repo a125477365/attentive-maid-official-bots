@@ -1,11 +1,14 @@
 {
   "tools": [
+    "ask_bot",
+    "medication_record",
+    "read_health",
     "remember",
+    "request_skill",
     "schedule_reminder",
     "search_history",
-    "ask_bot",
-    "use_skill",
-    "request_skill"
+    "set_health_consent",
+    "use_skill"
   ],
   "skills": [],
   "data_scopes": [

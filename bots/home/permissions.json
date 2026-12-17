@@ -1,11 +1,12 @@
 {
   "tools": [
+    "ask_bot",
+    "housework_record",
     "remember",
+    "request_skill",
     "schedule_reminder",
     "search_history",
-    "ask_bot",
-    "use_skill",
-    "request_skill"
+    "use_skill"
   ],
   "skills": [],
   "data_scopes": [

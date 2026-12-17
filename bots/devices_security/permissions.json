@@ -1,12 +1,13 @@
 {
   "tools": [
+    "ask_bot",
+    "device_event_record",
+    "list_alerts",
     "list_devices",
     "list_rooms",
-    "list_alerts",
     "request_confirmation",
-    "ask_bot",
-    "use_skill",
-    "request_skill"
+    "request_skill",
+    "use_skill"
   ],
   "skills": [],
   "data_scopes": [

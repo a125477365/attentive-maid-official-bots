@@ -1,11 +1,12 @@
 {
   "tools": [
-    "remember",
-    "search_history",
     "ask_bot",
-    "use_skill",
+    "finance_record",
+    "remember",
+    "request_confirmation",
     "request_skill",
-    "request_confirmation"
+    "search_history",
+    "use_skill"
   ],
   "skills": [],
   "data_scopes": [

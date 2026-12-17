@@ -1,12 +1,13 @@
 {
   "tools": [
-    "remember",
-    "search_history",
+    "add_shopping_item",
     "ask_bot",
-    "use_skill",
-    "request_skill",
     "list_shopping_items",
-    "add_shopping_item"
+    "nutrition_record",
+    "remember",
+    "request_skill",
+    "search_history",
+    "use_skill"
   ],
   "skills": [],
   "data_scopes": [

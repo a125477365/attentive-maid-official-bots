@@ -1,12 +1,13 @@
 {
   "tools": [
+    "ask_bot",
     "remember",
+    "request_confirmation",
+    "request_skill",
     "schedule_reminder",
     "search_history",
-    "ask_bot",
-    "use_skill",
-    "request_skill",
-    "request_confirmation"
+    "travel_record",
+    "use_skill"
   ],
   "skills": [],
   "data_scopes": [

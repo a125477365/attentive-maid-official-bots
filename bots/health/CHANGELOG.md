@@ -12,3 +12,7 @@
 
 - 能力卡补数据档位 tier、分工 overlaps_with，与框架官方卡对齐。
 - rules.json 补数据政策（readers/总管家可见/同意门/未成年客人/导出删除）与新建审批规则。
+
+## 1.2.1
+
+- permissions.json 补齐本 Bot 领域工具声明，与框架逐 Bot 工具矩阵对齐（需应用 1.2.40）。

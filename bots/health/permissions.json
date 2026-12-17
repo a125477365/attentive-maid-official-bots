@@ -1,10 +1,14 @@
 {
   "tools": [
-    "remember",
-    "search_history",
     "ask_bot",
-    "use_skill",
-    "request_skill"
+    "read_health",
+    "record_self_report",
+    "record_vital",
+    "remember",
+    "request_skill",
+    "search_history",
+    "set_health_consent",
+    "use_skill"
   ],
   "skills": [],
   "data_scopes": [
