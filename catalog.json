@@ -50,19 +50,35 @@
         "soul.md": "52f57c343d90a18b28cff7be23fdea8b6d8702a791665057056bacc10f251701",
         "tests/cases.json": "ec3a51c7e9a21e0c169fdb87057eff16b5ad2f9367077930e1165c1cbac9260e"
       },
-      "signature": "04trWKc1dIT8be9hpD04d9eggYQgjT7yiddngAWgxWPzhi07BFyX/tDcj4DnqF14qK9FZZcZ4XW1NiZ44Y9ACg=="
+      "signature": "04trWKc1dIT8be9hpD04d9eggYQgjT7yiddngAWgxWPzhi07BFyX/tDcj4DnqF14qK9FZZcZ4XW1NiZ44Y9ACg==",
+      "permissions": {
+        "tools": [
+          "ask_bot",
+          "remember",
+          "schedule_reminder",
+          "search_history",
+          "use_skill",
+          "request_skill",
+          "get_weather"
+        ],
+        "skills": [],
+        "data_scopes": [
+          "coordinator_template"
+        ],
+        "domains": []
+      }
     },
     {
       "package_id": "official/devices_security",
       "bot_key": "devices_security",
       "name": "设备安全",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "author": "Attentive Maid Official",
       "source": "official",
       "description": "家里设备状态与安全告警",
       "purpose": "家里设备状态与安全告警",
       "audience": "家庭成员",
-      "min_app_version": "1.2.40",
+      "min_app_version": "1.2.57",
       "license": "MIT",
       "keywords": [
         "设备",
@@ -91,30 +107,57 @@
       },
       "path": "bots/devices_security",
       "files": {
-        "CHANGELOG.md": "be8ea2134bd548a2415c4275be92d53760ca7a9c9e595edd731652e60a65face",
+        "CHANGELOG.md": "2777cda3ca8f0913fae7be119a2e174b2ad0ca3c9c5f7bacb019af46370e2269",
         "LICENSE": "89ed2703a38762c528df3c553b4c9af5028628565f5b04e4fd9de12ff36fec25",
         "avatar.json": "8948c17e02cdb070268cc0ea46abf380b498b988488563aafb294039bacc0d2e",
         "capability.json": "2df3bffdeacb809a3f17795fe341b84744fc1bd63a1b35c693a80ccc4ac25c01",
-        "manifest.json": "407cd775a2096f84d561725c8c69c7b0de3fa807876e02a0f3ee29a49d6fee0a",
-        "permissions.json": "ac9afe4d2618f86db41928064a3ac4a41d69d908509e851735c08294287d74b4",
-        "prompt.md": "8862d26d1a43188f9e9334ae4e6e3a4250f11a944a69e27f55ecf2389e208743",
+        "manifest.json": "c3f984b1d1ca6ec658de27263a30e785301ff2cba1abb44185c28aca494c62a5",
+        "permissions.json": "3f3e6505767bc79c893467014942be5584b9dd4b096242e33aab36435438906a",
+        "prompt.md": "65b56e2c80c6c22f87b5919fcdde64771641db1b14ed105efa925f338d2cccf9",
         "rules.json": "3fa57e2d36810983f0aa05df42ac0d6dde22868f786c6390ff9c4c1450dce522",
         "soul.md": "a3c3eb3a16e6dc1799360e270dd7ffaacd6922102429e88790b6c496d2d9a49e",
         "tests/cases.json": "b256f30dd76899f0ef4206dcc23c1dbdbc5d7b270667030800fff96558f0b5b5"
       },
-      "signature": "8RGaHMiSWk09X0ZJ5LfNU6kl3vPDcHKQtfRfjC9lnUtBfo2BEAVqWujEf8RqNevlD0GWSU59XdnhHlAvkYGsCg=="
+      "signature": "XOcb3187z2V0Z5F3XdnnNOYm/QkFI2OWBkncLd9DUiDFclLVxcDJ90P5JKSQ0erLkgh3877ssFR04GZ4lxkJAQ==",
+      "voice_alias": "安防管家",
+      "voice": {
+        "voice": "echo",
+        "speed": 0.95,
+        "pitch": -2,
+        "volume": 80,
+        "tone": "沉稳警觉"
+      },
+      "permissions": {
+        "tools": [
+          "ask_bot",
+          "device_event_record",
+          "list_alerts",
+          "list_devices",
+          "list_rooms",
+          "request_confirmation",
+          "request_skill",
+          "schedule_reminder",
+          "use_skill"
+        ],
+        "skills": [],
+        "data_scopes": [
+          "device_status",
+          "security_alerts"
+        ],
+        "domains": []
+      }
     },
     {
       "package_id": "official/exercise",
       "bot_key": "exercise",
       "name": "运动健身",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "author": "Attentive Maid Official",
       "source": "official",
       "description": "运动计划、散步伸展、活动提醒",
       "purpose": "运动计划、散步伸展、活动提醒",
       "audience": "家庭成员",
-      "min_app_version": "1.2.40",
+      "min_app_version": "1.2.57",
       "license": "MIT",
       "keywords": [
         "运动",
@@ -142,30 +185,54 @@
       },
       "path": "bots/exercise",
       "files": {
-        "CHANGELOG.md": "be8ea2134bd548a2415c4275be92d53760ca7a9c9e595edd731652e60a65face",
+        "CHANGELOG.md": "0d638b207da4ff268ddd0521dae3c4adb2dec33eeaf159ad5941f2d36e0d94c4",
         "LICENSE": "89ed2703a38762c528df3c553b4c9af5028628565f5b04e4fd9de12ff36fec25",
         "avatar.json": "690acb2e8914285975ce8b36e46f7dc972f6f3456f8bc3ef1821b8089ae458c8",
         "capability.json": "b3cc91ab3f83d09b1d23dddf33152a5f049f38d5aa2d6003d7421a7960abfe8e",
-        "manifest.json": "2c06f451ac0a4dc0f5ce38055c6b3b3030f42423714869ba6fc4426c642aa680",
+        "manifest.json": "92ee5bde869e6048314b12dbe456a179c4bf9cc6f99b2d86bbdc0fbe76ad3c56",
         "permissions.json": "8624da52c4660b32fcd240cab38c6920c44fe3fd6288da5b1888666654b6286b",
-        "prompt.md": "7b39388beede63d0ad6c00fcbc7363758207dc8fcd0e60dc12f5b0899558d1d7",
+        "prompt.md": "e908f9ae48d3196da51595feb742a5d466216bc39c6ce00289c404f7593b40f0",
         "rules.json": "a9ea5c181f6acdf3fd6890d96dcdd8d7ce6ad18def75f2900c3f851c7563f183",
         "soul.md": "bf16d0aa2cd35d1c6aa36fc24f5a5a9028f5d6816b5a34c4cf1a9aa66e0fd413",
         "tests/cases.json": "80ee3b738053a8170f1f8133166ba2b431a9d4526bbcc7881754155f27eb730f"
       },
-      "signature": "cqVvrybgd7GxXx/B+3f7WIeqSozJA76yHRRWP/TxaRYzUTT1Bv5ds9hr4uvnTxW01i+VJZqMk08Unb1CXkvmDA=="
+      "signature": "unLuV7G9GUqTnRXA9w2ysFOb16BDGr18Ma3CJhxNatHqqLwppih4764XXCDpBVM8X1STTPSKaATf7AqH62B1BQ==",
+      "voice_alias": "教练",
+      "voice": {
+        "voice": "onyx",
+        "speed": 1.05,
+        "pitch": 0,
+        "volume": 85,
+        "tone": "有活力"
+      },
+      "permissions": {
+        "tools": [
+          "activity_record",
+          "ask_bot",
+          "remember",
+          "request_skill",
+          "schedule_reminder",
+          "search_history",
+          "use_skill"
+        ],
+        "skills": [],
+        "data_scopes": [
+          "exercise_preferences"
+        ],
+        "domains": []
+      }
     },
     {
       "package_id": "official/finance",
       "bot_key": "finance",
       "name": "家庭财务",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "author": "Attentive Maid Official",
       "source": "official",
       "description": "家庭记账、预算与账单整理",
       "purpose": "家庭记账、预算与账单整理",
       "audience": "家庭成员",
-      "min_app_version": "1.2.40",
+      "min_app_version": "1.2.57",
       "license": "MIT",
       "keywords": [
         "财务",
@@ -194,30 +261,55 @@
       },
       "path": "bots/finance",
       "files": {
-        "CHANGELOG.md": "be8ea2134bd548a2415c4275be92d53760ca7a9c9e595edd731652e60a65face",
+        "CHANGELOG.md": "0eee84a42b8b301c394d89b332221e66134e8414727c796eb442f24fca337680",
         "LICENSE": "89ed2703a38762c528df3c553b4c9af5028628565f5b04e4fd9de12ff36fec25",
         "avatar.json": "9d79e324f38f8392429c1ed9bb70b3c05f07b408e4c408c6c05e81064e35b0ab",
-        "capability.json": "e97b51858b4770063c2484129c76288bd09605d0911d4dbe74c4554eaaf06b7d",
-        "manifest.json": "1e302aa5195c6bb76c3a4d6a04efeee170dd6a3c4821819318af6302c6418f6d",
-        "permissions.json": "8b29f69e722407b2d654634b8c1fae63c5ea0249caffe88250580162769a9628",
-        "prompt.md": "49e276cc783347e5aefc81a1550b01dbb6ab0ba50555b64812ac9134ad7647c4",
+        "capability.json": "9fc56f808f31e399976a2767327935cdd439eaadac28e4624a2c1204dc6abaed",
+        "manifest.json": "9934963c48d2079e1d75ab3906fb705e9ac683b620a6d0dffac3b4b45a2e3120",
+        "permissions.json": "eaad399655724cb10df7303a3f4a99c45e625dea6cf6ef7e5ca51fb1ce144349",
+        "prompt.md": "817f13369e03567896328c61df8ef68f7cd32a01270f9f050b74c53281f8fb5f",
         "rules.json": "ce9a5cc113dc45fd52286df075e26bcae66dbf6f1a2556558f9d37df8e7a60c9",
         "soul.md": "0c84818ddcfde8a439ff7a4cd8153abb7ddcf411a4dd72a91cfdaebf0bb14065",
         "tests/cases.json": "6fc94a5ffa68f83348531ca5c893156e4b020e105564a1a9235e493216764a20"
       },
-      "signature": "ihKWWopr+YBzgWJVyOtBq+rvKnEu5Kghot5oF+J9/W61Vs5TXnCIqBn1/y/cN+XMuFsPHG0ukzW8sW0pX5U9Bg=="
+      "signature": "sm9p0tulbVBUzHRqie/G+B5hgHH4x1/UHFsU9hhbJmK4hMh02so7KrBPWS4mN4ggjSSANeoExq5sapEW03MbAg==",
+      "voice_alias": "账房",
+      "voice": {
+        "voice": "alloy",
+        "speed": 1.0,
+        "pitch": -1,
+        "volume": 80,
+        "tone": "条理清楚"
+      },
+      "permissions": {
+        "tools": [
+          "ask_bot",
+          "finance_record",
+          "remember",
+          "request_confirmation",
+          "request_skill",
+          "schedule_reminder",
+          "search_history",
+          "use_skill"
+        ],
+        "skills": [],
+        "data_scopes": [
+          "household_finance"
+        ],
+        "domains": []
+      }
     },
     {
       "package_id": "official/health",
       "bot_key": "health",
       "name": "身体监护",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "author": "Attentive Maid Official",
       "source": "official",
       "description": "身体记录、血压心率、健康自述整理",
       "purpose": "身体记录、血压心率、健康自述整理",
       "audience": "家庭成员",
-      "min_app_version": "1.2.40",
+      "min_app_version": "1.2.57",
       "license": "MIT",
       "keywords": [
         "身体",
@@ -245,30 +337,57 @@
       },
       "path": "bots/health",
       "files": {
-        "CHANGELOG.md": "be8ea2134bd548a2415c4275be92d53760ca7a9c9e595edd731652e60a65face",
+        "CHANGELOG.md": "2a4d2cd96e86b49b4432bbfa5f83df90171a1cbdd532c84b7467469164453f5e",
         "LICENSE": "89ed2703a38762c528df3c553b4c9af5028628565f5b04e4fd9de12ff36fec25",
         "avatar.json": "ea89b847da4ddd2913e8b7be3189679af824a76c4dca91074d62f4372b2ec141",
         "capability.json": "0c75e011aee7c776efd956c0e14f8a4b7f4aae48d5cff38fb5a15d59e93a38cc",
-        "manifest.json": "de37dadebd1513a9ac0b1c48fc724f1976788bbcf1f846ce3af518651dd6a97d",
-        "permissions.json": "48a741dfe7bf1be09ece886220e5dd41a75cce2ae5f3b4a092fe5c1ab73540ea",
-        "prompt.md": "9a5788899b3d1f5a485c7b2a0fddadec342e304898e41cc2c9b9a2fd979718da",
+        "manifest.json": "f995d0104191736e90fbed419656034d00711adc38dfa6c3f62ff618f358bcb7",
+        "permissions.json": "a4c3faf079a3ab32f66b5ca6401b11bcbbdc0ff78932c61bd5a4858792e37993",
+        "prompt.md": "e1ee3ec0be9d31a9cddea0a88f285eb239ff5da7cea96fb6de4ba11bc46c6eb1",
         "rules.json": "1bd70a39a44af73fa1a910fb01b3562b21313cb261ac593ee0b8298fde29e0f2",
         "soul.md": "ca4ad9e2ee03438633737f7c45fd33faef32340cdd0875445558fd0a3232c395",
         "tests/cases.json": "20662c74c63a61edc48ff1d074ff99b8a7c8342269c15794d2db7337d7ebbcf3"
       },
-      "signature": "SC+m9u+X6xuzComnyjXou2lSMhW4jMFDZfsNIoWWz/7/HEmDQjg15Ptd6uAH0nGKFyPjJS+4bssXnkvI7nmnDg=="
+      "signature": "V1NCKyOKgaNnN6EjGWzOwC7KE1EnMu9yhu/C1+XSUgy3PeSQJtrpBvs8eG1Rrmr9OLmhOUpclDwmV4oFj4zEBw==",
+      "voice_alias": "健康助手",
+      "voice": {
+        "voice": "shimmer",
+        "speed": 0.9,
+        "pitch": -1,
+        "volume": 80,
+        "tone": "温和稳重"
+      },
+      "permissions": {
+        "tools": [
+          "ask_bot",
+          "read_health",
+          "record_self_report",
+          "record_vital",
+          "remember",
+          "request_skill",
+          "schedule_reminder",
+          "search_history",
+          "set_health_consent",
+          "use_skill"
+        ],
+        "skills": [],
+        "data_scopes": [
+          "health_self_report"
+        ],
+        "domains": []
+      }
     },
     {
       "package_id": "official/home",
       "bot_key": "home",
       "name": "家务管家",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "author": "Attentive Maid Official",
       "source": "official",
       "description": "家务排班、清洁与维修提醒",
       "purpose": "家务排班、清洁与维修提醒",
       "audience": "家庭成员",
-      "min_app_version": "1.2.40",
+      "min_app_version": "1.2.57",
       "license": "MIT",
       "keywords": [
         "家务",
@@ -296,30 +415,54 @@
       },
       "path": "bots/home",
       "files": {
-        "CHANGELOG.md": "be8ea2134bd548a2415c4275be92d53760ca7a9c9e595edd731652e60a65face",
+        "CHANGELOG.md": "d6fdc28274f3cc0d003fe28c455eddacc3a7660091623ba21d89f9f9cb9e0276",
         "LICENSE": "89ed2703a38762c528df3c553b4c9af5028628565f5b04e4fd9de12ff36fec25",
         "avatar.json": "b80f04155046b7a78720b6c385f1f578ac280a712c09f4ce180fd1e83aac7e17",
         "capability.json": "5601681115646ba2986536d7bc457f64ff04feacf733db93883c7613c92d287b",
-        "manifest.json": "f866c3fa46c198ec52d1edacfb1a9876ff8593a86185c7f854ef5ee20ee2c1ab",
+        "manifest.json": "56fbf4d3736aa7b6c15949cc310287eaa00c413279b400ce53abe63f8752b771",
         "permissions.json": "8f8dc364b9219c7eec70a422bf2bf8360300885a2a4796ce4c5bb0fe759f0fff",
-        "prompt.md": "f5bea41415cc1ed2f503e3054b38ed6f141819f79ab1aed44b34d6e9eea64d0c",
+        "prompt.md": "53c9f7e1e54a928e06b4367735255053ae4772ff5018f569cf3e4c129fa2c226",
         "rules.json": "748a297343e8048473b058006205d413ec5bca8db5d106cbf46e58c7f9236d4c",
         "soul.md": "300803cf4eaf968c117f18f9667dc6b1bc8ab228e8b9ee86ed2e4359923fe1d2",
         "tests/cases.json": "3dbdf44b0e4d73c9043db1f3c052d1204c28197524f30ae25bccf065fc463b34"
       },
-      "signature": "lkGZnX3Bsy0oripuXGN1R0aW2mb3u3EY1kWTvXRAIs8rRe7mEDY4pXrnTLQSsc7G5+uFp1Qwn7piw5gnRcJxCw=="
+      "signature": "dkay5oE6j2UUpQ1N8RqKKKAUT+12oSUPlZ6KMtXu+Sfkg41kChdhzB3B857qryUZg+rzub4GQOPcxA++YKZ9Dw==",
+      "voice_alias": "家务助手",
+      "voice": {
+        "voice": "nova",
+        "speed": 0.95,
+        "pitch": 1,
+        "volume": 80,
+        "tone": "利落亲切"
+      },
+      "permissions": {
+        "tools": [
+          "ask_bot",
+          "housework_record",
+          "remember",
+          "request_skill",
+          "schedule_reminder",
+          "search_history",
+          "use_skill"
+        ],
+        "skills": [],
+        "data_scopes": [
+          "household_tasks"
+        ],
+        "domains": []
+      }
     },
     {
       "package_id": "official/medication",
       "bot_key": "medication",
       "name": "用药管理",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "author": "Attentive Maid Official",
       "source": "official",
       "description": "用药提醒与记录（不建议剂量）",
       "purpose": "用药提醒与记录（不建议剂量）",
       "audience": "家庭成员",
-      "min_app_version": "1.2.40",
+      "min_app_version": "1.2.57",
       "license": "MIT",
       "keywords": [
         "用药",
@@ -345,30 +488,56 @@
       },
       "path": "bots/medication",
       "files": {
-        "CHANGELOG.md": "be8ea2134bd548a2415c4275be92d53760ca7a9c9e595edd731652e60a65face",
+        "CHANGELOG.md": "b3df2f5ebe55c093327128365ea6cef0dda1aa11b224968179c065bd086b55f8",
         "LICENSE": "89ed2703a38762c528df3c553b4c9af5028628565f5b04e4fd9de12ff36fec25",
         "avatar.json": "b76cb2719646756ffba10d54acf58fbc4c99a760b3d5a58fec8b32ca4441d4fa",
         "capability.json": "09e010fa1ed95e08d3677c76979d966587cc48a2d95b8b0de126a94f4a729b88",
-        "manifest.json": "5d01d75ae86805c3da114f0efb0a293fa60a15d90668659459c734d68c30bb2f",
+        "manifest.json": "9763a7cb0ef84ab7753b9a9a7b281193bf7b292e579ee4d2e4f09ba82a72f667",
         "permissions.json": "d11eb83dc73544ceb65abd19ba22276af5b36381cce27aefe4466477c4dcfbbd",
-        "prompt.md": "1e678489e90c0528dcf28ba635af4b8a7418ac99fd2fbfed3242be9493ac9927",
+        "prompt.md": "2b525d077d9e5752b8fa838c3fd37f115c774bf6a3cdb4d218ab2d132bab24f1",
         "rules.json": "075ea20562cfc156de3edd18727d984cf9255b7ac2c8a8a243f8a3270c846bd4",
         "soul.md": "f86c4c11b9bc7045512a14c11e0cdf0b1715cb7ac935352d3eef6533aa503bb5",
         "tests/cases.json": "ed790cb8a6cc9607eea91f4a73b00916ba6ffa76b65da80fa59b7d37c88de3f7"
       },
-      "signature": "ZFip5YIQ9TzpvbsA53YnQDfONkuvkscz8RgkoOCKzuZ6eHsXdkgmWoOGYPeauz3umTvZOj/uzkZDpZgOMC3fDg=="
+      "signature": "kWKYCcD/hvHd5psXV+PrHAzZZr88actkh8S6/mwRfnlxgfBbqJuhPIVIPx+OhG6cb18NOxXhisMJkOmBKecuAw==",
+      "voice_alias": "用药助手",
+      "voice": {
+        "voice": "alloy",
+        "speed": 0.9,
+        "pitch": 0,
+        "volume": 80,
+        "tone": "清楚提醒"
+      },
+      "permissions": {
+        "tools": [
+          "ask_bot",
+          "medication_record",
+          "read_health",
+          "remember",
+          "request_skill",
+          "schedule_reminder",
+          "search_history",
+          "set_health_consent",
+          "use_skill"
+        ],
+        "skills": [],
+        "data_scopes": [
+          "medication_records"
+        ],
+        "domains": []
+      }
     },
     {
       "package_id": "official/nutrition",
       "bot_key": "nutrition",
       "name": "营养厨师",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "author": "Attentive Maid Official",
       "source": "official",
       "description": "家常菜谱、饮食搭配、购物清单",
       "purpose": "家常菜谱、饮食搭配、购物清单",
       "audience": "家庭成员",
-      "min_app_version": "1.2.40",
+      "min_app_version": "1.2.57",
       "license": "MIT",
       "keywords": [
         "营养",
@@ -397,30 +566,56 @@
       },
       "path": "bots/nutrition",
       "files": {
-        "CHANGELOG.md": "be8ea2134bd548a2415c4275be92d53760ca7a9c9e595edd731652e60a65face",
+        "CHANGELOG.md": "11509aaf0e820ce666d503349b057fbdcce8369ecc95f870a0e519b940874eb9",
         "LICENSE": "89ed2703a38762c528df3c553b4c9af5028628565f5b04e4fd9de12ff36fec25",
         "avatar.json": "c5ba5691e6842c6d3bfe55fae2f920709709f74487f7c281a5b56c0731fccf5a",
-        "capability.json": "6ec8eb622a34e909377e5d191b9f26cbf8978d819e92b55c547997c35bdcb8d1",
-        "manifest.json": "861f3eb759d809deaf985c4a8f0f63d51891c07e5730cd2592d15464de95ceb8",
-        "permissions.json": "49f0d54e092ff60d978b48312d2ba142873b7fb594d783b00a7990d37244c95e",
-        "prompt.md": "6da74a4d44ae053c8f51878e1626121218ca0188beee660160fe26df597f5d2e",
+        "capability.json": "9125aea95f6e90c2b5163216d10d3325867ca4c5228ec99c124a666b8b494434",
+        "manifest.json": "ddd5d3fda32a398bcd30fe75d058b2dbacca341b7f64102840a164c9c2ca9e8f",
+        "permissions.json": "fc174dd4dfdb000390985726b19d761d8922e600169212c860c6d2f09b0770ab",
+        "prompt.md": "ab338bbc4367dedd32c24ddec03d359e5143332a3475490ab4ceee43178e3f3b",
         "rules.json": "95c3874a52c05fae606771946d9a92dc7cc13d9434a320b52b9a24f84b4480ec",
         "soul.md": "834d634c87d4a0612cd47e0d88766cf67abbdbfdc244e9746bcc489a2886cbd7",
         "tests/cases.json": "d711794848865570199ce5929fd3f37fc75a6a7730dd6d7699a1541f98cdfb5a"
       },
-      "signature": "wfm5oZbJbCjhnTnpkIrDK2qOEZNitoWVNc/536BbEeLBgGMPBalWyzoGGo9STsztDDoLsRqZwnpM8iA8GTUyDQ=="
+      "signature": "INABhrg9nOpxhSX5ZwGiU/47lhgC5OH/4uHsGkxoVxmcZlHczsIEzplN1GdpVZqOJdaSqRufOFxyQDr01sqfAQ==",
+      "voice_alias": "大厨",
+      "voice": {
+        "voice": "fable",
+        "speed": 1.0,
+        "pitch": 0,
+        "volume": 80,
+        "tone": "热情家常"
+      },
+      "permissions": {
+        "tools": [
+          "add_shopping_item",
+          "ask_bot",
+          "list_shopping_items",
+          "nutrition_record",
+          "remember",
+          "request_skill",
+          "schedule_reminder",
+          "search_history",
+          "use_skill"
+        ],
+        "skills": [],
+        "data_scopes": [
+          "household_preferences"
+        ],
+        "domains": []
+      }
     },
     {
       "package_id": "official/skill_manager",
       "bot_key": "skill_manager",
       "name": "技能管理",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "author": "Attentive Maid Official",
       "source": "official",
       "description": "管全家技能 · 分配权限",
       "purpose": "管全家技能 · 分配权限",
       "audience": "家庭成员",
-      "min_app_version": "1.2.39",
+      "min_app_version": "1.2.57",
       "license": "MIT",
       "keywords": [
         "技能"
@@ -443,18 +638,38 @@
       },
       "path": "bots/skill_manager",
       "files": {
-        "CHANGELOG.md": "66c0e39a2f8a0c83bfa633e9a01cb3b776c4cf6eea3796f50f5e568c40d85ba7",
+        "CHANGELOG.md": "cf9a7a3831cb1e7b425aac790dd121bb0938784ed7dd9adf1d7bf4dc70ac5216",
         "LICENSE": "89ed2703a38762c528df3c553b4c9af5028628565f5b04e4fd9de12ff36fec25",
         "avatar.json": "495b02575be0dbf466939956f102126a2253cb6201344018f4beeaf20d85e372",
         "capability.json": "df79bbb37287e789c5ee5a660bd087f42dac6e502934ae0bdecc6841dcf9bc89",
-        "manifest.json": "e39bda2b22ef2cb3b2df8e100b725278b168427f5ebb0905a78c2f38a4532aff",
+        "manifest.json": "476040718905bed3b9c535f0ef034a8180f4029c8d2a2e18180888b750385eb4",
         "permissions.json": "26efeb37ddb2b5ae119e0da21294a2f0dba1db4634ccb2388d3d4c4492a8b910",
-        "prompt.md": "acd9bd465604d31ec45d73ad10e2e47f75c4510b83d82e4ca0dda56a2135742f",
+        "prompt.md": "1901241510f7bb28b6e53844bf837b61bf6339997d2eca8bcbc8ccc31c1d37c3",
         "rules.json": "c53c4ba8eae8baed4634494099acd5604953a4c042cb63a58afa410a7496acc6",
         "soul.md": "eced451aa58f6d2c26a3a2af67858622a83b7012ff98fd818edf76c06023ab99",
         "tests/cases.json": "3e3bac3ec91e1dbdbd24cafaab06605a964fdc673f1c3b7cf6b0b34e62062f83"
       },
-      "signature": "PYzecFheUzrmKiGMWRbIrnS8TxABhzKTCHq9+lArK682XZLbBffiAnvEooNBSgYYIqRbX0u2oqk4URF+EkD/DQ=="
+      "signature": "L5VwmdujuW/Eol0atBT0L6qaVG2Hae+NtrKwA6ToPpEwKRd5ReO2jHt4qRlDFO/aLfPOHwV443w05/vUBDOODQ==",
+      "voice_alias": "技能师傅",
+      "voice": {
+        "voice": "echo",
+        "speed": 1.0,
+        "pitch": 0,
+        "volume": 80,
+        "tone": "简洁专业"
+      },
+      "permissions": {
+        "tools": [
+          "manage_skill",
+          "draft_skill",
+          "ask_bot"
+        ],
+        "skills": [],
+        "data_scopes": [
+          "skill_registry"
+        ],
+        "domains": []
+      }
     },
     {
       "package_id": "official/steward",
@@ -504,19 +719,35 @@
         "soul.md": "ddfade6ae4057ae64c81fa6525a78e669bd0e165f3eef45f2907f0c5e29d7fe3",
         "tests/cases.json": "530fc0d4ce41133403590c74299a7f748b5465035215be822d150c76073a9e24"
       },
-      "signature": "KERFYfyYlENgmK+LgXWvqrjG4pHbTDlrV64fssF199KwL1ocZxieEyrSGRT6hiTPIkoLtvjoEoGcWms8HoTKAg=="
+      "signature": "KERFYfyYlENgmK+LgXWvqrjG4pHbTDlrV64fssF199KwL1ocZxieEyrSGRT6hiTPIkoLtvjoEoGcWms8HoTKAg==",
+      "permissions": {
+        "tools": [
+          "ask_bot",
+          "remember",
+          "schedule_reminder",
+          "search_history",
+          "use_skill",
+          "request_skill",
+          "get_weather"
+        ],
+        "skills": [],
+        "data_scopes": [
+          "steward_template"
+        ],
+        "domains": []
+      }
     },
     {
       "package_id": "official/study",
       "bot_key": "study",
       "name": "学习私教",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "author": "Attentive Maid Official",
       "source": "official",
       "description": "作业辅导、错题整理、学习计划",
       "purpose": "作业辅导、错题整理、学习计划",
       "audience": "家庭成员",
-      "min_app_version": "1.2.39",
+      "min_app_version": "1.2.57",
       "license": "MIT",
       "keywords": [
         "学习",
@@ -547,30 +778,55 @@
       },
       "path": "bots/study",
       "files": {
-        "CHANGELOG.md": "4546374074c46c3981bcf6086cfa79bd2ea150ea1bc7e344bf354546bd6f124d",
+        "CHANGELOG.md": "85e8b4bff2ca3cda883637fd356158982ff001631ab1d9b8191339922ee51b5c",
         "LICENSE": "89ed2703a38762c528df3c553b4c9af5028628565f5b04e4fd9de12ff36fec25",
         "avatar.json": "c0823be348f420f0620ffdc86d189294ebbeb992547e56d62e4cdc4746f72c7e",
         "capability.json": "df6cae21609755a755be0c4502637408f84805a33129bab4458d3f6ba6d6d6d7",
-        "manifest.json": "fc2d411eaf8d313378623396ed9a345ef71d5dc723d8e85ef97cf139177a65d6",
-        "permissions.json": "ffd1c5b951ad91dd5c4345b5250adccb5d8e261b400aa3032bbf5ac9aee0a52d",
-        "prompt.md": "695031002c6c33603f881b1f03b7945e9af0d7304f5276c7b6a5fa51ac36e874",
+        "manifest.json": "6c1de1107308ec3c585df6df7ef82b5ef265d40984ccae1622cb7a993ff0b0fc",
+        "permissions.json": "7a44725a3fc25ef9e36914e57b269d13d30b7540edab0120b6614aa699ed5724",
+        "prompt.md": "4c4977043520a6e5fe8028900f2c2f614d378d4410548409982ce837c1a65fe6",
         "rules.json": "7d9968194505c31e725d2c2bbf79e5947da41b57f620c5f8c9125b01cbaf9ada",
         "soul.md": "8119f712a35f8161d09cb8eee9a9d8593b3ccb23259bce02e282179bb1e0b597",
         "tests/cases.json": "a7f8f6a51997c27e30d6f5a1c9fa9f61ea85ae154c339b9e06025d0ca7b66f43"
       },
-      "signature": "ISFeR3YJMOmoBhqY3WUn22SMdb7tzqHpy5hwKlS0NSZ1FCduEYEgWkA0kP4uR7Nr4d8NuzbOOUeyH9/y6WVMAg=="
+      "signature": "0C2piDpUT+RpbKgt9SjqUFOTQoK5mBolssUidWdkt8oEdx9tR18N6xMapZdK2kmXOgWoU94SMbd36mKHkXiOCg==",
+      "voice_alias": "老师",
+      "voice": {
+        "voice": "nova",
+        "speed": 1.0,
+        "pitch": 0,
+        "volume": 80,
+        "tone": "耐心清楚"
+      },
+      "permissions": {
+        "tools": [
+          "ask_bot",
+          "remember",
+          "request_skill",
+          "schedule_reminder",
+          "search_history",
+          "study_record",
+          "use_skill"
+        ],
+        "skills": [],
+        "data_scopes": [
+          "learner_profile",
+          "study_records"
+        ],
+        "domains": []
+      }
     },
     {
       "package_id": "official/travel",
       "bot_key": "travel",
       "name": "出行管家",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "author": "Attentive Maid Official",
       "source": "official",
       "description": "出行计划、行程与行李清单",
       "purpose": "出行计划、行程与行李清单",
       "audience": "家庭成员",
-      "min_app_version": "1.2.40",
+      "min_app_version": "1.2.57",
       "license": "MIT",
       "keywords": [
         "出行",
@@ -598,30 +854,55 @@
       },
       "path": "bots/travel",
       "files": {
-        "CHANGELOG.md": "be8ea2134bd548a2415c4275be92d53760ca7a9c9e595edd731652e60a65face",
+        "CHANGELOG.md": "0f743cd7fecaafa9a5e384ae9919368f5193db4d5457614b64684b7c634606b3",
         "LICENSE": "89ed2703a38762c528df3c553b4c9af5028628565f5b04e4fd9de12ff36fec25",
         "avatar.json": "495b02575be0dbf466939956f102126a2253cb6201344018f4beeaf20d85e372",
         "capability.json": "2d361b0b770cad6ccfcff4f362a587d3e0943ffead8637a3613eadacca515125",
-        "manifest.json": "b68b48f323a0d160a3d9aff695fdf0489bd2c9f9611fdf7c39355a4c393fcac2",
+        "manifest.json": "315193ada3260a4408567b411d51348b4c350315a31a53bdc8ecfd5608771de0",
         "permissions.json": "e1ee39bfeaa586331c172c63a898c1dd6e6ca6680fe498b5b996163e7ac7d0cb",
-        "prompt.md": "a98d0e0386ef5fccadcacdf6e114b69ccca22e36924fb530e40597cbb46a538e",
+        "prompt.md": "6b17fa41ad18d9d8eb8fcb70533bd5b4eb6c8eb71ef229239b0988b6ec346980",
         "rules.json": "81d865b38ec7dcedefc005c12dd01b2613316cb22fed3c0346ff23d1e414ee8d",
         "soul.md": "1a4e01a5f200184257d5a0adfabe1ad4a895a1fa788539e5cc4b9e0d714699cf",
         "tests/cases.json": "aa684aeca46b0c3efbe79bdbcdee1af404f4cd62dde9943d21075c98d9104feb"
       },
-      "signature": "LVEBoUB+qAtgbjRrCtNlEJjS9N9UUSN4uS4yabj3wrSDLLHvz8p/5ChHlvre2TwBBzr5LDScP9a8FNy27oekAg=="
+      "signature": "JpIrcyO7SWTOlNg+nWKQKzIJKm1V7WClxQCP1CVcY3dlQwe402YC3W1E1+zZ9vHpNblbnReknkGy0wrmjgyZCQ==",
+      "voice_alias": "向导",
+      "voice": {
+        "voice": "fable",
+        "speed": 1.05,
+        "pitch": 1,
+        "volume": 80,
+        "tone": "轻松明快"
+      },
+      "permissions": {
+        "tools": [
+          "ask_bot",
+          "remember",
+          "request_confirmation",
+          "request_skill",
+          "schedule_reminder",
+          "search_history",
+          "travel_record",
+          "use_skill"
+        ],
+        "skills": [],
+        "data_scopes": [
+          "travel_plans"
+        ],
+        "domains": []
+      }
     },
     {
       "package_id": "official/wellbeing",
       "bot_key": "wellbeing",
       "name": "心理陪伴",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "author": "Attentive Maid Official",
       "source": "official",
       "description": "情绪陪伴、作息整理",
       "purpose": "情绪陪伴、作息整理",
       "audience": "家庭成员",
-      "min_app_version": "1.2.40",
+      "min_app_version": "1.2.57",
       "license": "MIT",
       "keywords": [
         "心理",
@@ -649,19 +930,46 @@
       },
       "path": "bots/wellbeing",
       "files": {
-        "CHANGELOG.md": "be8ea2134bd548a2415c4275be92d53760ca7a9c9e595edd731652e60a65face",
+        "CHANGELOG.md": "4922a674c0af48fd0f8c497f786eab1c0ac0d934509f0a350afc196ec12337da",
         "LICENSE": "89ed2703a38762c528df3c553b4c9af5028628565f5b04e4fd9de12ff36fec25",
         "avatar.json": "3c29df7c8386d42e40b25316e17b792053e055c37d30a941b8f56d673930371f",
         "capability.json": "235265db4078dbede284779c89236028d8b91a4934fedc0efc1710582f6cea45",
-        "manifest.json": "b8a9bc33ec3cd80192de9b472270799a97e056c8e523b77d9c1c2c27c2b704ca",
-        "permissions.json": "b734f919e6f92f35bd9cc5fe300777d7d3219166bb4642a196a1059a815dc406",
-        "prompt.md": "d12f61a092f6a8dd626228da71221dcffbce22665e7f7dc4548a1f24d8ee8a2b",
+        "manifest.json": "a3e0042246aac104f26b1038429f89f17e4652f4861ce468ec269e4dea53fe19",
+        "permissions.json": "3722b800b21dfe691b44242206174c12181178431cdadace7ae0b5df0bc58550",
+        "prompt.md": "28a029c68cc0d18ba56d3a809224f80fb112646dd61d9e828cfb5d8df66d5c0c",
         "rules.json": "3e6edd3837a13b6cabbf359876b6bee0734a8e711f9791b344bd5f2280bc426a",
         "soul.md": "973a3905f8568699af8b503ff8c435661fad358c9bd5f9b6f7305960407283e5",
         "tests/cases.json": "8973f8372ac5f78719695b094227e0efb72c24f3d399b541da7c9a6f2e970077"
       },
-      "signature": "BK4cCxnBLreMfSc8lj2SBWtL0KlEn/JzpDIcbmxX9Kx/uaeSQF2UZZL3Ipk//mDA7iE39oHeVGoRet+VuNyTDg=="
+      "signature": "mn/m3sFukSGUfBN/PUZNuOHR4xNjB0sTMvh3keZ5p4nu6QM8kJqsvhS9bYCVASiAWVUxsGw73nJnbzNL4i9KBw==",
+      "voice_alias": "知心伙伴",
+      "voice": {
+        "voice": "shimmer",
+        "speed": 0.85,
+        "pitch": 1,
+        "volume": 75,
+        "tone": "柔和陪伴"
+      },
+      "permissions": {
+        "tools": [
+          "ask_bot",
+          "read_health",
+          "record_self_report",
+          "record_vital",
+          "remember",
+          "request_skill",
+          "schedule_reminder",
+          "search_history",
+          "set_health_consent",
+          "use_skill"
+        ],
+        "skills": [],
+        "data_scopes": [
+          "wellbeing_self_report"
+        ],
+        "domains": []
+      }
     }
   ],
-  "signature": "toRFskuWYOW7v9K15V0rgM49oc/RMwbqG4ToZEgbIr5iYtLdgecNWZNWxeyCDuZl0sUZ5zSsaVIVRqEEUVILAw=="
+  "signature": "8dwOLZDpt+yf9Gh9G7T42MUZWqyyyb4o+u8Yof68hohDXDVXEjG03psZlaUugDKKiZN6mRWO9pHf3FBsUyKUCQ=="
 }

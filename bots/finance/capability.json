@@ -12,6 +12,8 @@
       "subject": "household",
       "tier": "financial",
       "readers": [
+        "self",
+        "guardian",
         "owner"
       ],
       "coordinator_view": "summary"

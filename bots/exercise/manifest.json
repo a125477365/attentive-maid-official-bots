@@ -2,13 +2,13 @@
   "package_id": "official/exercise",
   "bot_key": "exercise",
   "name": "运动健身",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "author": "Attentive Maid Official",
   "source": "official",
   "description": "运动计划、散步伸展、活动提醒",
   "purpose": "运动计划、散步伸展、活动提醒",
   "audience": "家庭成员",
-  "min_app_version": "1.2.40",
+  "min_app_version": "1.2.57",
   "license": "MIT",
   "keywords": [
     "运动",
@@ -33,5 +33,13 @@
     "data_tier": "ordinary",
     "needs_member": true,
     "consent_gate": null
+  },
+  "voice_alias": "教练",
+  "voice": {
+    "voice": "onyx",
+    "speed": 1.05,
+    "pitch": 0,
+    "volume": 85,
+    "tone": "有活力"
   }
 }

@@ -2,13 +2,13 @@
   "package_id": "official/medication",
   "bot_key": "medication",
   "name": "用药管理",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "author": "Attentive Maid Official",
   "source": "official",
   "description": "用药提醒与记录（不建议剂量）",
   "purpose": "用药提醒与记录（不建议剂量）",
   "audience": "家庭成员",
-  "min_app_version": "1.2.40",
+  "min_app_version": "1.2.57",
   "license": "MIT",
   "keywords": [
     "用药",
@@ -31,5 +31,13 @@
     "data_tier": "ordinary",
     "needs_member": true,
     "consent_gate": "specialist_health_context"
+  },
+  "voice_alias": "用药助手",
+  "voice": {
+    "voice": "alloy",
+    "speed": 0.9,
+    "pitch": 0,
+    "volume": 80,
+    "tone": "清楚提醒"
   }
 }

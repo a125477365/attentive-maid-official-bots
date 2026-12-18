@@ -8,7 +8,17 @@
   ],
   "data_owned": [
     {
-      "scope": "饮食偏好与购物清单",
+      "scope": "饮食偏好档案",
+      "subject": "member",
+      "tier": "ordinary",
+      "readers": [
+        "self",
+        "guardian"
+      ],
+      "coordinator_view": "summary"
+    },
+    {
+      "scope": "购物清单",
       "subject": "household",
       "tier": "ordinary",
       "readers": [

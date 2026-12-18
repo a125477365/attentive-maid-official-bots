@@ -5,6 +5,7 @@
     "remember",
     "request_confirmation",
     "request_skill",
+    "schedule_reminder",
     "search_history",
     "use_skill"
   ],

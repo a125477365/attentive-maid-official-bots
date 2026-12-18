@@ -2,13 +2,13 @@
   "package_id": "official/skill_manager",
   "bot_key": "skill_manager",
   "name": "技能管理",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "author": "Attentive Maid Official",
   "source": "official",
   "description": "管全家技能 · 分配权限",
   "purpose": "管全家技能 · 分配权限",
   "audience": "家庭成员",
-  "min_app_version": "1.2.39",
+  "min_app_version": "1.2.57",
   "license": "MIT",
   "keywords": [
     "技能"
@@ -28,5 +28,13 @@
     "data_tier": "ordinary",
     "needs_member": false,
     "consent_gate": null
+  },
+  "voice_alias": "技能师傅",
+  "voice": {
+    "voice": "echo",
+    "speed": 1.0,
+    "pitch": 0,
+    "volume": 80,
+    "tone": "简洁专业"
   }
 }

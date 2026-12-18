@@ -2,13 +2,13 @@
   "package_id": "official/finance",
   "bot_key": "finance",
   "name": "家庭财务",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "author": "Attentive Maid Official",
   "source": "official",
   "description": "家庭记账、预算与账单整理",
   "purpose": "家庭记账、预算与账单整理",
   "audience": "家庭成员",
-  "min_app_version": "1.2.40",
+  "min_app_version": "1.2.57",
   "license": "MIT",
   "keywords": [
     "财务",
@@ -34,5 +34,13 @@
     "data_tier": "financial",
     "needs_member": false,
     "consent_gate": null
+  },
+  "voice_alias": "账房",
+  "voice": {
+    "voice": "alloy",
+    "speed": 1.0,
+    "pitch": -1,
+    "volume": 80,
+    "tone": "条理清楚"
   }
 }

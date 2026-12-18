@@ -6,6 +6,7 @@
     "record_vital",
     "remember",
     "request_skill",
+    "schedule_reminder",
     "search_history",
     "set_health_consent",
     "use_skill"
